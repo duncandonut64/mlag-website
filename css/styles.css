@@ -64,6 +64,11 @@ nav a img {
 	color: yellow;
 }
 
+.mlag-roster {
+	background-color: #F4F4F4;
+	text-align: center;
+}
+
 .mlag-social-media {
 	font-size: 2em;
 }

@@ -26,6 +26,9 @@ $(document).ready(function() {
               <a class="nav-link" href="meeting_notes.html">Opening Meeting Notes</a>
             </li>
             <li class="nav-item">
+              <a class="nav-link" href="tournament_documents.html">Super Tournament Documents</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="mlag-committee.html">MLAG Steering Committee</a>
             </li>
             <li class="nav-item">
